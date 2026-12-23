@@ -3,7 +3,7 @@
 
 [![Release](https://img.shields.io/github/v/release/jcdenis/cinecturlink2?color=lightblue)](https://github.com/JcDenis/cinecturlink2/releases)
 ![Date](https://img.shields.io/github/release-date/jcdenis/cinecturlink2?color=red)
-[![Dotclear](https://img.shields.io/badge/dotclear-v2.36-137bbb.svg)](https://fr.dotclear.org/download)
+[![Dotclear](https://img.shields.io/badge/dotclear-v2.40-137bbb.svg)](https://fr.dotclear.org/download)
 [![Repository](https://img.shields.io/badge/repository-official-9ac123.svg)](https://dotclear.org/plugin/detail/cinecturlink2)
 [![License](https://img.shields.io/github/license/jcdenis/cinecturlink2?color=white)](https://github.com/JcDenis/cinecturlink2/blob/master/LICENSE)
 
@@ -20,7 +20,7 @@ A user guide with screenshots is available in French: [guide d'utilisation](http
 ## REQUIREMENTS
 
 * Dotclear 2.40
-* PHP 8.1+
+* PHP 8.2+
 * Dotclear admin permission for configuration
 * Dotclear contentadmin permission for management
 * System writable directory on public path to store picture
