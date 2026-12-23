@@ -125,8 +125,7 @@
           <tpl:Block name="_entry-full-footer-post-info">
             <p class="post-info">
               <span class="post-author">{{tpl:lang By}} {{tpl:c2EntryFromAuthor}} (<a href="{{tpl:c2EntryURL}}" title="{{tpl:lang link}}">{{tpl:lang link}}</a>), </span>
-              <span class="post-author">{{tpl:lang By}} {{tpl:c2EntryFromAuthor}}, </span>
-              <span class="post-date"><time datetime="{tpl:c2EntryDate}}, {{tpl:c2EntryTime}}">{{tpl:c2EntryDate}}</time>.</span>
+              <span class="post-date"><time datetime="{{tpl:c2EntryDate iso8601="1"}}">{{tpl:c2EntryDate}}</time>.</span>
               <tpl:c2EntryIf has_category="1">
                 <span class="post-cat"><a href="{{tpl:c2EntryCategoryURL}}">{{tpl:c2EntryCategory encode_html="1"}}</a></span>
               </tpl:c2EntryIf>
