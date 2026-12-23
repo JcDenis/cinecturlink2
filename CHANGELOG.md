@@ -1,3 +1,7 @@
+cinecturlink2 2.10 - 2026.12.23
+===========================================================
+* [fix] Public page: author displayed twice, malformed date (#4)
+
 cinecturlink2 2.9.1 - 2026.11.23
 ===========================================================
 * [new] Links for an AI assistant connected with ClaudetteMcp (list_cinecturlinks, set_cinecturlink)
